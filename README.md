@@ -92,11 +92,12 @@ Example:
   "action": "Updated",
   "performed_by": "admin_222",
   "performed_at": "2026-06-25 20:09:00",
+  "metadata":{
   "first_name": {
     "old_value": "Ahmad",
     "new_value": "Mohammad"
+  }},
   }
-}
 ```
 
 This provides accountability and traceability, which are commonly required in government, educational, and enterprise systems.
