@@ -1,0 +1,5 @@
+*.pyc
+adminstatic/*
+.vscode*
+__pycache__
+db.sqlite3
